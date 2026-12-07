@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOP: Masjid Outreach Platform</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>MOP: Masjid Outreach Platform</h1>
+    <span class="subtitle">Demo, data from Prayers Connect</span>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel active" id="panel-masajid">
+        <input id="search" type="search" placeholder="Search by name or city" autocomplete="off">
+        <label class="field">State
+          <select id="state-filter"><option value="">All states</option></select>
+        </label>
+        <div class="counter" id="counter">Loading…</div>
+        <ul class="results" id="results"></ul>
+      </section>
+    </aside>
+    <div id="map"></div>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script src="data/masajid.js"></script>
+  <script src="data/demo_crm.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/usmap.js"></script>
+  <script src="js/density.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
